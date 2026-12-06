@@ -1,6 +1,6 @@
 window.__SCHOLAR_CACHE__ = {
-  "citations": 795,
+  "citations": 802,
   "scholar_url": "https://scholar.google.com/citations?user=BsQ8IUcAAAAJ&hl=en",
-  "updated_at": "2026-12-03T16:21:04Z",
+  "updated_at": "2026-12-06T21:39:23Z",
   "source": "Google Scholar"
 };
