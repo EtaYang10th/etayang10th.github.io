@@ -458,6 +458,10 @@ summary:focus-visible {
     color: var(--text-tertiary);
 }
 
+.role-links {
+    margin: 12px 0 0;
+}
+
 .education-item,
 .teaching-item,
 .publication-item,
