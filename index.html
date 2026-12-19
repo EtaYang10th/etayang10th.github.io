@@ -159,134 +159,251 @@
 
     <section id="publications" class="section">
         <div class="section-heading">
-            <div>
-                <h2>Publications</h2>
-                <p class="section-lead">Selected publications in multimodal language modeling, agents, reinforcement learning, and computer vision.</p>
-            </div>
+            <h2>Publications</h2>
             <div id="citation-count" aria-live="polite"></div>
         </div>
 
         <div class="sub-section">
             <h3>MLLM &amp; LLM</h3>
-            <div class="item publication-item">
-                <h3><a href="https://arxiv.org/abs/2602.03061">Evaluating LLMs When They Do Not Know the Answer: Statistical Evaluation of Mathematical Reasoning via Comparative Signals</a></h3>
-                <p class="authors">Zihan Dong, Zhixian Zhang, <strong>Yang Zhou</strong>, Can Jin, Ruijia Wu, Linjun Zhang</p>
-                <p class="venue"><span class="badge badge-accepted">ICML 2026</span></p>
-            </div>
-            <div class="item publication-item">
-                <h3><a href="https://arxiv.org/abs/2503.13794">LED: LLM Enhanced Open-Vocabulary Object Detection without Human Curated Data Generation</a></h3>
-                <p class="authors"><strong>Yang Zhou</strong>, Shiyu Zhao, Yuxiao Chen, Zhengting Wang, Can Jin, Dimitris N. Metaxas</p>
-                <p class="venue"><span class="badge badge-accepted">CVPR 2026</span> <a class="paper-link" href="https://etayang10th.github.io/led-ovd-blog/" target="_blank" rel="noopener">Website</a></p>
-            </div>
-            <div class="item publication-item">
-                <h3>Latent Reward Steering: An Adaptive Inference-Time Framework that Implicitly Promotes Cognitive Behaviors in Reasoning LLMs</h3>
-                <p class="authors">Jiakang Li, Guanyu Zhu, Can Jin, Chenxi Huang, Dexu Yu, Ronghao Chen, <strong>Yang Zhou</strong>, Hongwu Peng, Xuanqi Lan, Dimitris N. Metaxas, Youhua Li</p>
-                <p class="venue"><span class="badge badge-accepted">EMNLP 2026</span></p>
-            </div>
+            <article class="item publication-item">
+                <a class="paper-figure" href="images/publications/math-evaluation.webp" aria-haspopup="dialog">
+                    <img src="images/publications/math-evaluation.webp" alt="Comparison of traditional and semiparametric evaluation of mathematical reasoning" loading="lazy" decoding="async">
+                </a>
+                <div class="item-content">
+                    <h4><a href="https://arxiv.org/abs/2602.03061">Evaluating LLMs When They Do Not Know the Answer: Statistical Evaluation of Mathematical Reasoning via Comparative Signals</a></h4>
+                    <p class="authors">Zihan Dong, Zhixian Zhang, <strong>Yang Zhou</strong>, Can Jin, Ruijia Wu, Linjun Zhang</p>
+                    <p class="venue"><span class="badge badge-accepted">ICML 2026</span></p>
+                </div>
+            </article>
+            <article class="item publication-item">
+                <a class="paper-figure" href="images/publications/led.webp" aria-haspopup="dialog">
+                    <img src="images/publications/led.webp" alt="LED architecture linking a multimodal language model and an object detector" loading="lazy" decoding="async">
+                </a>
+                <div class="item-content">
+                    <h4><a href="https://arxiv.org/abs/2503.13794">LED: LLM Enhanced Open-Vocabulary Object Detection without Human Curated Data Generation</a></h4>
+                    <p class="authors"><strong>Yang Zhou</strong>, Shiyu Zhao, Yuxiao Chen, Zhengting Wang, Can Jin, Dimitris N. Metaxas</p>
+                    <p class="venue"><span class="badge badge-accepted">CVPR 2026</span> <a class="paper-link" href="https://etayang10th.github.io/led-ovd-blog/" target="_blank" rel="noopener">Website</a></p>
+                </div>
+            </article>
+            <details class="collapsible-panel">
+                <summary class="collapsible-summary">
+                    <span>Other Collaborative Work</span>
+                    <span class="collapsible-meta">1 paper</span>
+                </summary>
+                <div class="collapsible-content">
+                    <article class="item publication-item">
+                        <a class="paper-figure" href="images/publications/latent-reward-steering.webp" aria-haspopup="dialog">
+                            <img src="images/publications/latent-reward-steering.webp" alt="Latent reward learning and steering during inference" loading="lazy" decoding="async">
+                        </a>
+                        <div class="item-content">
+                            <h4><a href="https://arxiv.org/abs/2606.00726">Latent Reward Steering: An Adaptive Inference-Time Framework that Implicitly Promotes Cognitive Behaviors in Reasoning LLMs</a></h4>
+                            <p class="authors">Jiakang Li, Guanyu Zhu, Can Jin, Chenxi Huang, Dexu Yu, Ronghao Chen, <strong>Yang Zhou</strong>, Hongwu Peng, Xuanqi Lan, Dimitris N. Metaxas, Youhua Li</p>
+                            <p class="venue"><span class="badge badge-accepted">EMNLP 2026</span></p>
+                        </div>
+                    </article>
+                </div>
+            </details>
         </div>
 
         <div class="sub-section">
             <h3>Multi-Agent</h3>
-            <div class="item publication-item">
-                <h3><a href="https://arxiv.org/abs/2605.09192">Evidence Over Plans: Online Trajectory Verification for Skill Distillation</a></h3>
-                <p class="authors"><strong>Yang Zhou</strong>, Zihan Dong, Zhenting Wang, Can Jin, Shiyu Zhao, Bangwei Guo, Difei Gu, Linjun Zhang, Mu Zhou, Dimitris N. Metaxas</p>
-                <p class="venue"><span class="badge badge-accepted">ICLR 2027</span> <a class="paper-link" href="https://etayang10th.github.io/spark-blog/" target="_blank" rel="noopener">Website</a></p>
-            </div>
-            <div class="item publication-item">
-                <h3><a href="https://arxiv.org/abs/2511.17729">M<sup>3</sup>-Bench: Multi-Modal, Multi-Hop, Multi-Threaded Tool-Using MLLM Agent Benchmark</a></h3>
-                <p class="authors"><strong>Yang Zhou</strong>, Mingyu Zhao, Zhenting Wang, Difei Gu, Bangwei Guo, Can Jin, Ligong Han, Shiyu Zhao, Mu Zhou, Dimitris N. Metaxas</p>
-                <p class="venue"><span class="badge badge-arxiv">arXiv, 2025</span> <a class="paper-link" href="https://etayang10th.github.io/m3-bench-blog/" target="_blank" rel="noopener">Website</a></p>
-            </div>
-            <div class="item publication-item">
-                <h3>Agent Skill Evaluation and Evolution: Frameworks and Benchmarks</h3>
-                <p class="authors">Kexin Ding, <strong>Yang Zhou</strong>, Can Jin, Feng Tong, Mu Zhou, Dimitris N. Metaxas</p>
-                <p class="venue"><span class="badge badge-accepted">EMNLP 2026</span></p>
-            </div>
-            <div class="item publication-item">
-                <h3>Two Heads are Better Than One: Test-time Scaling of Multi-agent Collaborative Reasoning</h3>
-                <p class="authors">Can Jin, Hongwu Peng, Qixin Zhang, <strong>Yang Zhou</strong>, Yujin Tang, Tong Che, Dimitris N. Metaxas</p>
-                <p class="venue"><span class="badge badge-accepted">EMNLP 2026</span></p>
-            </div>
-            <div class="item publication-item">
-                <h3>Act More, Decide Less: Skill-Guided Adaptive Action Chunking for Long-Horizon LLM Agents</h3>
-                <p class="authors">Yanting Yang, Can Jin, Jinman Zhao, Jiahao Wu, <strong>Yang Zhou</strong>, Zhepeng Wang, Zhendong Wang, Mu Zhou, Dimitris N. Metaxas</p>
-                <p class="venue"><span class="badge badge-accepted">EMNLP 2026</span></p>
-            </div>
-            <div class="item publication-item">
-                <h3><a href="https://arxiv.org/abs/2612.18082">CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications</a></h3>
-                <p class="authors">CAMEL-AI.org, Guohao Li, Wendong Fan, Ziyi Yang, ..., <strong>Yang Zhou</strong>, ...</p>
-                <p class="venue"><span class="badge badge-arxiv">arXiv, 2026</span> <a class="paper-link" href="https://www.camel-ai.org/" target="_blank" rel="noopener">Website</a> <a class="paper-link" href="https://github.com/camel-ai/camel" target="_blank" rel="noopener">GitHub</a></p>
-            </div>
+            <article class="item publication-item">
+                <a class="paper-figure" href="images/publications/spark.webp" aria-haspopup="dialog">
+                    <img src="images/publications/spark.webp" alt="Skill generation and task construction pipelines in SPARK" loading="lazy" decoding="async">
+                </a>
+                <div class="item-content">
+                    <h4><a href="https://arxiv.org/abs/2605.09192">Evidence Over Plans: Online Trajectory Verification for Skill Distillation</a></h4>
+                    <p class="authors"><strong>Yang Zhou</strong>, Zihan Dong, Zhenting Wang, Can Jin, Shiyu Zhao, Bangwei Guo, Difei Gu, Linjun Zhang, Mu Zhou, Dimitris N. Metaxas</p>
+                    <p class="venue"><span class="badge badge-accepted">ICLR 2027</span> <a class="paper-link" href="https://etayang10th.github.io/spark-blog/" target="_blank" rel="noopener">Website</a></p>
+                </div>
+            </article>
+            <article class="item publication-item">
+                <a class="paper-figure" href="images/publications/m3-bench.webp" aria-haspopup="dialog">
+                    <img src="images/publications/m3-bench.webp" alt="M³-Bench task examples and a multimodal tool-use workflow" loading="lazy" decoding="async">
+                </a>
+                <div class="item-content">
+                    <h4><a href="https://arxiv.org/abs/2511.17729">M<sup>3</sup>-Bench: Multi-Modal, Multi-Hop, Multi-Threaded Tool-Using MLLM Agent Benchmark</a></h4>
+                    <p class="authors"><strong>Yang Zhou</strong>, Mingyu Zhao, Zhenting Wang, Difei Gu, Bangwei Guo, Can Jin, Ligong Han, Shiyu Zhao, Mu Zhou, Dimitris N. Metaxas</p>
+                    <p class="venue"><span class="badge badge-arxiv">arXiv, 2025</span> <a class="paper-link" href="https://etayang10th.github.io/m3-bench-blog/" target="_blank" rel="noopener">Website</a></p>
+                </div>
+            </article>
+            <article class="item publication-item">
+                <a class="paper-figure" href="images/publications/multi-agent-reasoning.webp" aria-haspopup="dialog">
+                    <img src="images/publications/multi-agent-reasoning.webp" alt="Generation and filtering of collaborative reasoning traces for multi-agent training" loading="lazy" decoding="async">
+                </a>
+                <div class="item-content">
+                    <h4><a href="https://arxiv.org/abs/2504.09772">Two Heads are Better Than One: Test-time Scaling of Multi-agent Collaborative Reasoning</a></h4>
+                    <p class="authors">Can Jin, Hongwu Peng, Qixin Zhang, <strong>Yang Zhou</strong>, Yujin Tang, Tong Che, Dimitris N. Metaxas</p>
+                    <p class="venue"><span class="badge badge-accepted">EMNLP 2026</span></p>
+                </div>
+            </article>
+            <article class="item publication-item">
+                <a class="paper-figure" href="images/publications/camel.webp" aria-haspopup="dialog">
+                    <img src="images/publications/camel.webp" alt="CAMEL framework components, interfaces and applications" loading="lazy" decoding="async">
+                </a>
+                <div class="item-content">
+                    <h4><a href="https://arxiv.org/abs/2612.18082">CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications</a></h4>
+                    <p class="authors">CAMEL-AI.org, Guohao Li, Wendong Fan, Ziyi Yang, ..., <strong>Yang Zhou</strong>, ...</p>
+                    <p class="venue"><span class="badge badge-arxiv">arXiv, 2026</span> <a class="paper-link" href="https://www.camel-ai.org/" target="_blank" rel="noopener">Website</a> <a class="paper-link" href="https://github.com/camel-ai/camel" target="_blank" rel="noopener">GitHub</a></p>
+                </div>
+            </article>
+            <details class="collapsible-panel">
+                <summary class="collapsible-summary">
+                    <span>Other Collaborative Work</span>
+                    <span class="collapsible-meta">2 papers</span>
+                </summary>
+                <div class="collapsible-content">
+                    <article class="item publication-item">
+                        <a class="paper-figure" href="images/publications/agent-skills.webp" aria-haspopup="dialog">
+                            <img src="images/publications/agent-skills.webp" alt="Agent skill creation, evolution and evaluation" loading="lazy" decoding="async">
+                        </a>
+                        <div class="item-content">
+                            <h4><a href="https://arxiv.org/abs/2606.11435">Agent Skill Evaluation and Evolution: Frameworks and Benchmarks</a></h4>
+                            <p class="authors">Kexin Ding, <strong>Yang Zhou</strong>, Can Jin, Feng Tong, Mu Zhou, Dimitris N. Metaxas</p>
+                            <p class="venue"><span class="badge badge-accepted">EMNLP 2026</span></p>
+                        </div>
+                    </article>
+                    <article class="item publication-item">
+                        <a class="paper-figure" href="images/publications/space.webp" aria-haspopup="dialog">
+                            <img src="images/publications/space.webp" alt="Skill induction, rollout modes and adaptive action chunking in SPACE" loading="lazy" decoding="async">
+                        </a>
+                        <div class="item-content">
+                            <h4><a href="https://arxiv.org/abs/2609.02042">Act More, Decide Less: Skill-Guided Adaptive Action Chunking for Long-Horizon LLM Agents</a></h4>
+                            <p class="authors">Yanting Yang, Can Jin, Jinman Zhao, Jiahao Wu, <strong>Yang Zhou</strong>, Zhepeng Wang, Zhendong Wang, Mu Zhou, Dimitris N. Metaxas</p>
+                            <p class="venue"><span class="badge badge-accepted">EMNLP 2026</span></p>
+                        </div>
+                    </article>
+                </div>
+            </details>
         </div>
 
         <div class="sub-section">
             <h3>RL</h3>
-            <div class="item publication-item">
-                <h3>Just Reuse the Rollout Log-Probs: Stable Mixture-of-Experts Reinforcement Learning with a Vocabulary-KL Clip</h3>
-                <p class="authors">Zihan Dong, Shuo Yang, Chiyu Ma, Haozhe Li, <strong>Yang Zhou</strong>, Zihang Meng, Hao Zhou, Linjun Zhang, Guoyin Wang</p>
-                <p class="venue"><span class="badge badge-accepted">ICLR 2027</span></p>
-            </div>
-            <div class="item publication-item">
-                <h3><a href="https://arxiv.org/abs/2605.09188">DARE: Difficulty-Adaptive Reinforcement Learning with Co-Evolved Difficulty Estimation</a></h3>
-                <p class="authors"><strong>Yang Zhou</strong>, Can Jin, Zihan Dong, Zhepeng Wang, Yanting Yang, Shiyu Zhao, Lei Li, Runxue Bao, Yaochen Xie, Dimitris N. Metaxas</p>
-                <p class="venue"><span class="badge badge-arxiv">arXiv, 2026</span> <a class="paper-link" href="https://etayang10th.github.io/dare-blog/" target="_blank" rel="noopener">Website</a></p>
-            </div>
-            <div class="item publication-item">
-                <h3><a href="https://arxiv.org/abs/2508.14313">Your Reward Function for RL is Your Best PRM for Search: Unifying RL and Search-Based TTS</a></h3>
-                <p class="authors">Can Jin, <strong>Yang Zhou</strong>, Qixin Zhang, Hongwu Peng, Di Zhang, Marco Pavone, Ligong Han, Zhang‑Wei Hong, Tong Che, Dimitris N. Metaxas</p>
-                <p class="venue"><span class="badge badge-arxiv">arXiv, 2025</span></p>
-            </div>
+            <article class="item publication-item">
+                <a class="paper-figure" href="images/publications/dare.webp" aria-haspopup="dialog">
+                    <img src="images/publications/dare.webp" alt="Difficulty estimation and adaptive policy optimization in DARE" loading="lazy" decoding="async">
+                </a>
+                <div class="item-content">
+                    <h4><a href="https://arxiv.org/abs/2605.09188">DARE: Difficulty-Adaptive Reinforcement Learning with Co-Evolved Difficulty Estimation</a></h4>
+                    <p class="authors"><strong>Yang Zhou</strong>, Can Jin, Zihan Dong, Zhepeng Wang, Yanting Yang, Shiyu Zhao, Lei Li, Runxue Bao, Yaochen Xie, Dimitris N. Metaxas</p>
+                    <p class="venue"><span class="badge badge-arxiv">arXiv, 2026</span> <a class="paper-link" href="https://etayang10th.github.io/dare-blog/" target="_blank" rel="noopener">Website</a></p>
+                </div>
+            </article>
+            <article class="item publication-item">
+                <a class="paper-figure" href="images/publications/airl-s.webp" aria-haspopup="dialog">
+                    <img src="images/publications/airl-s.webp" alt="Reward learning and search strategies in AIRL-S" loading="lazy" decoding="async">
+                </a>
+                <div class="item-content">
+                    <h4><a href="https://arxiv.org/abs/2508.14313">Your Reward Function for RL is Your Best PRM for Search: Unifying RL and Search-Based TTS</a></h4>
+                    <p class="authors">Can Jin, <strong>Yang Zhou</strong>, Qixin Zhang, Hongwu Peng, Di Zhang, Marco Pavone, Ligong Han, Zhang‑Wei Hong, Tong Che, Dimitris N. Metaxas</p>
+                    <p class="venue"><span class="badge badge-arxiv">arXiv, 2025</span></p>
+                </div>
+            </article>
+            <details class="collapsible-panel">
+                <summary class="collapsible-summary">
+                    <span>Other Collaborative Work</span>
+                    <span class="collapsible-meta">1 paper</span>
+                </summary>
+                <div class="collapsible-content">
+                    <article class="item publication-item">
+                        <div class="item-content">
+                            <h4>Just Reuse the Rollout Log-Probs: Stable Mixture-of-Experts Reinforcement Learning with a Vocabulary-KL Clip</h4>
+                            <p class="authors">Zihan Dong, Shuo Yang, Chiyu Ma, Haozhe Li, <strong>Yang Zhou</strong>, Zihang Meng, Hao Zhou, Linjun Zhang, Guoyin Wang</p>
+                            <p class="venue"><span class="badge badge-accepted">ICLR 2027</span></p>
+                        </div>
+                    </article>
+                </div>
+            </details>
         </div>
 
         <div class="sub-section">
             <h3>Computer Vision &amp; Medical Imaging</h3>
-            <div class="item publication-item">
-                <h3>ES-VP: Energy-Shaped Dynamic Low-Rank Visual Prompting for Efficient Model Adaptation</h3>
-                <p class="authors">Can Jin, Ying Li, Jingchen Sun, Hongwu Peng, Jiahui Zhao, <strong>Yang Zhou</strong>, Lei Li, Dimitris N. Metaxas</p>
-                <p class="venue"><span class="badge badge-accepted">ECCV 2026 Workshop (LIMIT)</span></p>
-            </div>
-            <div class="item publication-item">
-                <h3><a href="https://arxiv.org/abs/2501.07525">RadAlign: Advancing Radiology Report Generation with Vision-Language Concept Alignment</a></h3>
-                <p class="authors">Difei Gu, Yuxuan Gao, <strong>Yang Zhou</strong>, Mengmi Zhou, Dimitris Metaxas</p>
-                <p class="venue"><span class="badge badge-accepted">MICCAI 2025</span></p>
-            </div>
-            <div class="item publication-item">
-                <h3><a href="https://aclanthology.org/2024.signlang-1.45/">A Multimodal Spatio-Temporal GCN Model with Enhancements for Isolated Sign Recognition</a></h3>
-                <p class="authors"><strong>Yang Zhou</strong>, Zhaoyang Xia, Yuxiao Chen, Carol Neidle, Dimitris N. Metaxas</p>
-                <p class="venue"><span class="badge badge-accepted">LREC-COLING 2024</span></p>
-            </div>
-            <div class="item publication-item">
-                <h3><a href="https://link.springer.com/article/10.1007/s10462-022-10213-5">A Review of Convolutional Neural Network Architectures and Their Optimizations</a></h3>
-                <p class="authors">Shuang Cong, <strong>Yang Zhou</strong></p>
-                <p class="venue"><span class="badge badge-accepted">Artificial Intelligence Review</span> <span class="badge badge-muted">IF 9.588/Q1</span></p>
-            </div>
-            <div class="item publication-item">
-                <h3><a href="https://aclanthology.org/2024.signlang-1.44/">Diffusion Models for Sign Language Video Anonymization</a></h3>
-                <p class="authors">Zhaoyang Xia, <strong>Yang Zhou</strong>, Ligong Han, Carol Neidle, Dimitris N. Metaxas</p>
-                <p class="venue"><span class="badge badge-accepted">LREC-COLING 2024</span></p>
-            </div>
-
+            <article class="item publication-item">
+                <a class="paper-figure" href="images/publications/sign-recognition.webp" aria-haspopup="dialog">
+                    <img src="images/publications/sign-recognition.webp" alt="Spatio-temporal graph convolutional network for sign recognition" loading="lazy" decoding="async">
+                </a>
+                <div class="item-content">
+                    <h4><a href="https://aclanthology.org/2024.signlang-1.45/">A Multimodal Spatio-Temporal GCN Model with Enhancements for Isolated Sign Recognition</a></h4>
+                    <p class="authors"><strong>Yang Zhou</strong>, Zhaoyang Xia, Yuxiao Chen, Carol Neidle, Dimitris N. Metaxas</p>
+                    <p class="venue"><span class="badge badge-accepted">LREC-COLING 2024</span></p>
+                </div>
+            </article>
+            <article class="item publication-item">
+                <a class="paper-figure" href="images/publications/cnn-review.webp" aria-haspopup="dialog">
+                    <img src="images/publications/cnn-review.webp" alt="Convolution, pooling and fully connected layers in LeNet-5" loading="lazy" decoding="async">
+                </a>
+                <div class="item-content">
+                    <h4><a href="https://link.springer.com/article/10.1007/s10462-022-10213-5">A Review of Convolutional Neural Network Architectures and Their Optimizations</a></h4>
+                    <p class="authors">Shuang Cong, <strong>Yang Zhou</strong></p>
+                    <p class="venue"><span class="badge badge-accepted">Artificial Intelligence Review</span> <span class="badge badge-muted">IF 9.588/Q1</span></p>
+                </div>
+            </article>
+            <article class="item publication-item">
+                <a class="paper-figure" href="images/publications/sign-anonymization.webp" aria-haspopup="dialog">
+                    <img src="images/publications/sign-anonymization.webp" alt="Text-guided diffusion and face enhancement for sign language video anonymization" loading="lazy" decoding="async">
+                </a>
+                <div class="item-content">
+                    <h4><a href="https://aclanthology.org/2024.signlang-1.44/">Diffusion Models for Sign Language Video Anonymization</a></h4>
+                    <p class="authors">Zhaoyang Xia, <strong>Yang Zhou</strong>, Ligong Han, Carol Neidle, Dimitris N. Metaxas</p>
+                    <p class="venue"><span class="badge badge-accepted">LREC-COLING 2024</span></p>
+                </div>
+            </article>
             <details class="collapsible-panel">
                 <summary class="collapsible-summary">
                     <span>Other Collaborative Work</span>
-                    <span class="collapsible-meta">3 papers</span>
+                    <span class="collapsible-meta">5 papers</span>
                 </summary>
                 <div class="collapsible-content">
-                    <div class="item publication-item">
-                        <h3>UniPro: Unified Multi-Mode Medical Image Segmentation from 2D Images to 3D Volumes via Propagation</h3>
-                        <p class="authors">Bangwei Guo, Yunhe Gao, Meng Ye, <strong>Yang Zhou</strong>, Difei Gu, Guoning Zhang, Leon Axel, Dimitris N. Metaxas</p>
-                        <p class="venue"><span class="badge badge-accepted">NeurIPS 2026</span></p>
-                    </div>
-                    <div class="item publication-item">
-                        <h3><a href="https://arxiv.org/abs/2602.07311">LUCID-SAE: Learning Unified Vision-Language Sparse Codes for Interpretable Concept Discovery</a></h3>
-                        <p class="authors">Difei Gu, Yunhe Gao, Gerasimos Chatzoudis, Zihan Dong, Guoning Zhang, Bangwei Guo, <strong>Yang Zhou</strong>, Mu Zhou, Dimitris N. Metaxas</p>
-                        <p class="venue"><span class="badge badge-arxiv">arXiv, 2026</span></p>
-                    </div>
-                    <div class="item publication-item">
-                        <h3><a href="https://arxiv.org/abs/2509.25594">K-Prism: A Knowledge-Guided and Prompt Integrated Universal Medical Image Segmentation Model</a></h3>
-                        <p class="authors">Bangwei Guo, Yuxuan Gao, Mengqi Ye, Difei Gu, <strong>Yang Zhou</strong>, Leon Axel, Dimitris Metaxas</p>
-                        <p class="venue"><span class="badge badge-arxiv">arXiv, 2025</span></p>
-                    </div>
+                    <article class="item publication-item">
+                        <a class="paper-figure" href="images/publications/es-vp.webp" aria-haspopup="dialog">
+                            <img src="images/publications/es-vp.webp" alt="Low-rank initialization and energy-shaped visual prompting in ES-VP" loading="lazy" decoding="async">
+                        </a>
+                        <div class="item-content">
+                            <h4><a href="https://arxiv.org/abs/2608.21194">ES-VP: Energy-Shaped Dynamic Low-Rank Visual Prompting for Efficient Model Adaptation</a></h4>
+                            <p class="authors">Can Jin, Ying Li, Jingchen Sun, Hongwu Peng, Jiahui Zhao, <strong>Yang Zhou</strong>, Lei Li, Dimitris N. Metaxas</p>
+                            <p class="venue"><span class="badge badge-accepted">ECCV 2026 Workshop (LIMIT)</span></p>
+                        </div>
+                    </article>
+                    <article class="item publication-item">
+                        <a class="paper-figure" href="images/publications/radalign.webp" aria-haspopup="dialog">
+                            <img src="images/publications/radalign.webp" alt="Visual concepts and retrieved reports guide radiology report generation in RadAlign" loading="lazy" decoding="async">
+                        </a>
+                        <div class="item-content">
+                            <h4><a href="https://arxiv.org/abs/2501.07525">RadAlign: Advancing Radiology Report Generation with Vision-Language Concept Alignment</a></h4>
+                            <p class="authors">Difei Gu, Yuxuan Gao, <strong>Yang Zhou</strong>, Mengmi Zhou, Dimitris Metaxas</p>
+                            <p class="venue"><span class="badge badge-accepted">MICCAI 2025</span></p>
+                        </div>
+                    </article>
+                    <article class="item publication-item">
+                        <a class="paper-figure" href="images/publications/unipro.webp" aria-haspopup="dialog">
+                            <img src="images/publications/unipro.webp" alt="UniPro segmentation pipeline and two-stage training strategy" loading="lazy" decoding="async">
+                        </a>
+                        <div class="item-content">
+                            <h4><a href="https://arxiv.org/abs/2610.06938">UniPro: Unified Multi-Mode Medical Image Segmentation from 2D Images to 3D Volumes via Propagation</a></h4>
+                            <p class="authors">Bangwei Guo, Yunhe Gao, Meng Ye, <strong>Yang Zhou</strong>, Difei Gu, Guoning Zhang, Leon Axel, Dimitris N. Metaxas</p>
+                            <p class="venue"><span class="badge badge-accepted">NeurIPS 2026</span></p>
+                        </div>
+                    </article>
+                    <article class="item publication-item">
+                        <a class="paper-figure" href="images/publications/lucid-sae.webp" aria-haspopup="dialog">
+                            <img src="images/publications/lucid-sae.webp" alt="Image and text concept discovery and neuron interpretation in LUCID" loading="lazy" decoding="async">
+                        </a>
+                        <div class="item-content">
+                            <h4><a href="https://arxiv.org/abs/2602.07311">LUCID-SAE: Learning Unified Vision-Language Sparse Codes for Interpretable Concept Discovery</a></h4>
+                            <p class="authors">Difei Gu, Yunhe Gao, Gerasimos Chatzoudis, Zihan Dong, Guoning Zhang, Bangwei Guo, <strong>Yang Zhou</strong>, Mu Zhou, Dimitris N. Metaxas</p>
+                            <p class="venue"><span class="badge badge-arxiv">arXiv, 2026</span></p>
+                        </div>
+                    </article>
+                    <article class="item publication-item">
+                        <a class="paper-figure" href="images/publications/k-prism.webp" aria-haspopup="dialog">
+                            <img src="images/publications/k-prism.webp" alt="K-Prism segmentation architecture and knowledge integration modules" loading="lazy" decoding="async">
+                        </a>
+                        <div class="item-content">
+                            <h4><a href="https://arxiv.org/abs/2509.25594">K-Prism: A Knowledge-Guided and Prompt Integrated Universal Medical Image Segmentation Model</a></h4>
+                            <p class="authors">Bangwei Guo, Yuxuan Gao, Mengqi Ye, Difei Gu, <strong>Yang Zhou</strong>, Leon Axel, Dimitris Metaxas</p>
+                            <p class="venue"><span class="badge badge-arxiv">arXiv, 2025</span></p>
+                        </div>
+                    </article>
                 </div>
             </details>
         </div>
@@ -299,35 +416,45 @@
             <div class="collapsible-content">
                 <div class="sub-section">
                     <h3>Modeling &amp; Data Analysis</h3>
-                    <div class="item publication-item">
-                        <h3><a href="https://onlinelibrary.wiley.com/doi/epdf/10.1155/2019/6585102">A Multistory Building Evacuation Model Based on Multiple-Factor Analysis</a></h3>
-                        <p class="authors"><strong>Yang Zhou</strong>, Zichuan Fan</p>
-                        <p class="venue"><span class="badge badge-accepted">Advances in Civil Engineering</span> <span class="badge badge-muted">IF 1.924/Q3</span></p>
-                    </div>
+                    <article class="item publication-item">
+                        <div class="item-content">
+                            <h4><a href="https://onlinelibrary.wiley.com/doi/epdf/10.1155/2019/6585102">A Multistory Building Evacuation Model Based on Multiple-Factor Analysis</a></h4>
+                            <p class="authors"><strong>Yang Zhou</strong>, Zichuan Fan</p>
+                            <p class="venue"><span class="badge badge-accepted">Advances in Civil Engineering</span> <span class="badge badge-muted">IF 1.924/Q3</span></p>
+                        </div>
+                    </article>
                 </div>
 
                 <div class="sub-section">
                     <h3>Signals &amp; Systems</h3>
-                    <div class="item publication-item">
-                        <h3><a href="https://www.sciencedirect.com/science/article/pii/S0263224120314317">The Excitation and Detection of Lamb Waves in a Droplet-Loaded Plate Using Air-Coupled Ultrasonic Transducers</a></h3>
-                        <p class="authors">Zichuan Fan, <strong>Yang Zhou</strong>, Tanghong Wu</p>
-                        <p class="venue"><span class="badge badge-accepted">Measurement</span> <span class="badge badge-muted">IF 5.131/Q1</span></p>
-                    </div>
-                    <div class="item publication-item">
-                        <h3><a href="https://www.sciencedirect.com/science/article/pii/S0263224119307924">Quasi-Dispersion of Air-Coupled Ultrasonic Signal for Angle-Dependent Reception</a></h3>
-                        <p class="authors">Zichuan Fan, <strong>Yang Zhou</strong>, Tianhao Qie</p>
-                        <p class="venue"><span class="badge badge-accepted">Measurement</span> <span class="badge badge-muted">IF 5.131/Q1</span></p>
-                    </div>
-                    <div class="item publication-item">
-                        <h3><a href="https://ieeexplore.ieee.org/document/8813503">Multiphysics Model of Lamb Waves Propagation in a Plate Loaded with Droplets</a></h3>
-                        <p class="authors"><strong>Yang Zhou</strong>, Zichuan Fan</p>
-                        <p class="venue"><span class="badge badge-accepted">ICCAR 2019</span> <span class="badge badge-muted">IEEE</span></p>
-                    </div>
-                    <div class="item publication-item">
-                        <h3><a href="https://www.sciencedirect.com/science/article/pii/S0263224119303094">Multiple Reflective Signal Reception in Gas Flow Measurement Using Air-Coupled Leaky Lamb Waves</a></h3>
-                        <p class="authors">Zichuan Fan, Tianhao Qie, <strong>Yang Zhou</strong></p>
-                        <p class="venue"><span class="badge badge-accepted">Measurement</span> <span class="badge badge-muted">IF 5.131/Q1</span></p>
-                    </div>
+                    <article class="item publication-item">
+                        <div class="item-content">
+                            <h4><a href="https://www.sciencedirect.com/science/article/pii/S0263224120314317">The Excitation and Detection of Lamb Waves in a Droplet-Loaded Plate Using Air-Coupled Ultrasonic Transducers</a></h4>
+                            <p class="authors">Zichuan Fan, <strong>Yang Zhou</strong>, Tanghong Wu</p>
+                            <p class="venue"><span class="badge badge-accepted">Measurement</span> <span class="badge badge-muted">IF 5.131/Q1</span></p>
+                        </div>
+                    </article>
+                    <article class="item publication-item">
+                        <div class="item-content">
+                            <h4><a href="https://www.sciencedirect.com/science/article/pii/S0263224119307924">Quasi-Dispersion of Air-Coupled Ultrasonic Signal for Angle-Dependent Reception</a></h4>
+                            <p class="authors">Zichuan Fan, <strong>Yang Zhou</strong>, Tianhao Qie</p>
+                            <p class="venue"><span class="badge badge-accepted">Measurement</span> <span class="badge badge-muted">IF 5.131/Q1</span></p>
+                        </div>
+                    </article>
+                    <article class="item publication-item">
+                        <div class="item-content">
+                            <h4><a href="https://ieeexplore.ieee.org/document/8813503">Multiphysics Model of Lamb Waves Propagation in a Plate Loaded with Droplets</a></h4>
+                            <p class="authors"><strong>Yang Zhou</strong>, Zichuan Fan</p>
+                            <p class="venue"><span class="badge badge-accepted">ICCAR 2019</span> <span class="badge badge-muted">IEEE</span></p>
+                        </div>
+                    </article>
+                    <article class="item publication-item">
+                        <div class="item-content">
+                            <h4><a href="https://www.sciencedirect.com/science/article/pii/S0263224119303094">Multiple Reflective Signal Reception in Gas Flow Measurement Using Air-Coupled Leaky Lamb Waves</a></h4>
+                            <p class="authors">Zichuan Fan, Tianhao Qie, <strong>Yang Zhou</strong></p>
+                            <p class="venue"><span class="badge badge-accepted">Measurement</span> <span class="badge badge-muted">IF 5.131/Q1</span></p>
+                        </div>
+                    </article>
                 </div>
             </div>
         </details>
@@ -441,6 +568,14 @@
     </section>
 </main>
 
+<dialog id="figure-viewer" aria-labelledby="figure-caption">
+    <form method="dialog">
+        <p id="figure-caption"></p>
+        <button type="submit" aria-label="Close figure" autofocus>&times;</button>
+    </form>
+    <img alt="">
+</dialog>
+
 <script src="data/scholar.js"></script>
 <script>
     function formatCacheDate(dateString) {
@@ -503,6 +638,26 @@
         }
     }
 
+    function setupFigureViewer() {
+        const viewer = document.getElementById('figure-viewer');
+        if (!viewer.showModal) return;
+
+        const image = viewer.querySelector('img');
+        const caption = document.getElementById('figure-caption');
+        document.querySelectorAll('.paper-figure').forEach((link) => {
+            link.addEventListener('click', (event) => {
+                if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+                event.preventDefault();
+                image.src = link.href;
+                caption.textContent = link.querySelector('img').alt;
+                viewer.showModal();
+            });
+        });
+        viewer.addEventListener('click', (event) => {
+            if (event.target === viewer) viewer.close();
+        });
+    }
+
     function setupScrollSpy() {
         const navLinks = Array.from(document.querySelectorAll('.nav-link'));
         const sections = navLinks
@@ -513,40 +668,34 @@
             return;
         }
 
-        const setActive = (id) => {
-            navLinks.forEach((link) => {
-                link.classList.toggle('active', link.getAttribute('href') === `#${id}`);
-            });
-        };
-
-        const observer = new IntersectionObserver(
-            (entries) => {
-                const visibleEntry = entries
-                    .filter((entry) => entry.isIntersecting)
-                    .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
-
-                if (visibleEntry) {
-                    setActive(visibleEntry.target.id);
-                }
-            },
-            {
-                rootMargin: '-30% 0px -55% 0px',
-                threshold: [0.15, 0.35, 0.6],
+        let activeSection;
+        function updateActiveSection() {
+            const marker = Math.max(125, window.innerHeight * 0.25);
+            const atEnd = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 1;
+            let current = sections[0];
+            for (const section of sections) {
+                if (!atEnd && section.getBoundingClientRect().top > marker) break;
+                current = section;
             }
-        );
-
-        sections.forEach((section) => observer.observe(section));
-
-        if (window.location.hash) {
-            setActive(window.location.hash.slice(1));
-        } else {
-            setActive(sections[0].id);
+            if (activeSection === current) return;
+            activeSection = current;
+            for (const link of navLinks) {
+                const active = link.hash === `#${current.id}`;
+                link.classList.toggle('active', active);
+                if (active) link.setAttribute('aria-current', 'location');
+                else link.removeAttribute('aria-current');
+            }
         }
+
+        window.addEventListener('scroll', updateActiveSection, { passive: true });
+        window.addEventListener('resize', updateActiveSection);
+        updateActiveSection();
     }
 
     document.addEventListener('DOMContentLoaded', () => {
         loadCitationCount();
         setupScrollSpy();
+        setupFigureViewer();
     });
 </script>
 </body>
